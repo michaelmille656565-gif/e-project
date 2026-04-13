@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Profiles | GADA Electronics</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+  <style>
+    .card-hover { transition: .4s; }
+    .card-hover:hover { transform: translateY(-10px); box-shadow: 0 20px 40px -10px rgba(0,0,0,.6); }
+    .cool-blue { color:#00f5ff; }
+    .rate { font-size: 22px; color: #facc15; } /* yellow-400 */
+  </style>
+</head>
+<body class="bg-slate-950 text-white">
+
+<!-- NAVBAR -->
+<nav class="bg-slate-950 border-b border-cyan-500 sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- CLICKABLE LOGO -->
+    <a href="index.html" class="flex items-center gap-3">
+      <i class="fas fa-snowflake text-4xl cool-blue"></i>
+      <h1 class="text-3xl font-bold tracking-tight">
+        FROSTEQ <span class="cool-blue"> ELECTRONICS</span>
+      </h1>
+    </a>
+
+    <!-- DESKTOP MENU -->
+    <div class="hidden md:flex gap-8 text-lg">
+      <a href="index.html" class="hover:cool-blue transition">Home</a>
+      <a href="products.html" class="hover:cool-blue transition">Products</a>
+      <a href="references.html" class="hover:cool-blue transition">References</a>
+      <a href="reviews.html" class="hover:cool-blue transition">Customer Views</a>
+      <a href="profiles.html" class="hover:cool-blue transition">Customer Profiles</a>
+      <a href="contact.html" class="hover:cool-blue transition">Contact</a>
+    </div>
+
+    <!-- MOBILE TOGGLE BUTTON -->
+    <button onclick="toggleMenu()" class="md:hidden text-3xl">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="hidden md:hidden bg-slate-900 py-6 px-6 space-y-4 text-lg">
+    <a href="index.html" class="block hover:text-cyan-400">Home</a>
+    <a href="products.html" class="block hover:text-cyan-400">Products</a>
+    <a href="references.html" class="block hover:text-cyan-400">References</a>
+    <a href="reviews.html" class="block hover:text-cyan-400">Customer Views</a>
+    <a href="profiles.html" class="block hover:text-cyan-400">Customer Profiles</a>
+    <a href="contact.html" class="block hover:text-cyan-400">Contact</a>
+  </div>
+</nav>
+
+<script>
+function toggleMenu() {
+  const menu = document.getElementById("mobileMenu");
+  menu.classList.toggle("hidden");
+}
+</script>
+
+<!-- PAGE HEADER -->
+<section class="text-center py-16">
+  <h2 class="text-5xl font-extrabold mb-4">Customer Profiles</h2>
+  <p class="text-cyan-400">Meet some of our premium clients</p>
+</section>
+
+<!-- PROFILES GRID -->
+<section class="max-w-7xl mx-auto px-6 pb-20 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-10">
+
+  <!-- 12 Profile Cards -->
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1011/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Ahmed Khan</h3>
+    <p class="text-cyan-300">Islamabad</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1012/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Ayesha Malik</h3>
+    <p class="text-cyan-300">Rawalpindi</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1013/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Bilal Ahmed</h3>
+    <p class="text-cyan-300">Karachi</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1014/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Hina Noor</h3>
+    <p class="text-cyan-300">Lahore</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1015/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Talha Rasheed</h3>
+    <p class="text-cyan-300">Faisalabad</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1016/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Sana Fatima</h3>
+    <p class="text-cyan-300">Multan</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1018/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Hamza Ali</h3>
+    <p class="text-cyan-300">Sialkot</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1020/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Maryam Iqbal</h3>
+    <p class="text-cyan-300">Gujranwala</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1024/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Ali Raza</h3>
+    <p class="text-cyan-300">Peshawar</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1025/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Laiba Asim</h3>
+    <p class="text-cyan-300">Quetta</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1027/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Zain Abbas</h3>
+    <p class="text-cyan-300">Hyderabad</p>
+  </div>
+
+  <div class="bg-slate-900 p-6 rounded-2xl card-hover text-center">
+    <img src="https://picsum.photos/id/1031/200" class="w-28 h-28 mx-auto rounded-full mb-4">
+    <h3 class="text-xl font-bold">Kinza Shah</h3>
+    <p class="text-cyan-300">Bahawalpur</p>
+  </div>
+
+</section>
+<!-- FOOTER -->
+<footer class="bg-slate-900 border-t border-cyan-500 mt-20">
+    <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-10">
+  
+      <!-- Logo + Intro -->
+      <div>
+        <h2 class="text-3xl font-bold tracking-tight mb-3">
+          GADA<span class="text-cyan-400">ELECTRONICS</span>
+        </h2>
+        <p class="text-gray-300 leading-relaxed">
+          Premium cooling solutions for every home in Pakistan.  
+          Trusted by thousands across Rawalpindi, Islamabad & Karachi.
+        </p>
+      </div>
+  
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4 text-cyan-400">Quick Links</h3>
+        <ul class="space-y-2 text-gray-300">
+          <li><a href="products.html" class="hover:text-cyan-400">Products</a></li>
+          <li><a href="references.html" class="hover:text-cyan-400">References</a></li>
+          <li><a href="reviews.html" class="hover:text-cyan-400">Customer Views</a></li>
+          <li><a href="profiles.html" class="hover:text-cyan-400">Customer Profiles</a></li>
+          <li><a href="contact.html" class="hover:text-cyan-400">Contact</a></li>
+        </ul>
+      </div>
+  
+      <!-- Contact -->
+      <div>
+        <h3 class="text-xl font-semibold mb-4 text-cyan-400">Contact Us</h3>
+        <p class="text-gray-300">📞 0300-1234567</p>
+        <p class="text-gray-300">📍 Rawalpindi | Islamabad | Karachi</p>
+        <p class="text-gray-300 mt-2">✉ info@forsteqelectronics.pk</p>
+      </div>
+  
+    </div>
+  
+    <div class="text-center py-4 border-t border-cyan-700 text-gray-400 text-sm">
+      © 2024 FROSTEQ Electronics — All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
